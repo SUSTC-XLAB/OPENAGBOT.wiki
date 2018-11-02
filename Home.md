@@ -2,13 +2,13 @@
 <img src="http://www.sustc.edu.cn/upload/images/pangcq/logo/%E4%B8%AD%E6%96%87%E5%B7%A6%E5%8F%B3(1).png" width='400px' >
 
 ***
-## <center>CHESNUT · 温室自动化机器人</center>
-# 项目计划书
-### 大创项目“温室自动化机器人”组
+## <center>CHESNUT · 温室自动化机器人 | CHESNUT · Greenhouse Robot</center>
+# 项目简介 | Project Introduction
+### 大创项目“温室自动化机器人”组 | TEAM “Automatic Robot in Greenhouse”
 ***
 
-项目名称：CHESNUT温室自动化助手机器人  
-项目单位：南方科技大学创新创业学院，温室自动化机器人大创项目组  
+项目名称："CHESNUT" 温室自动化助手机器人 | PROJECT NAME: "CHESNUT" Greenhouse Robot  
+项目单位：南方科技大学创新创业学院，温室自动化机器人大创项目组 | PROJEST TEAM: “Automatic Robot in Greenhouse” from SUSTech  
 地 址：广东省深圳市南山区学院大道1088号南方科技大学  
 电 话：18155702158  
 电子邮件：11610232@mail.sustc.edu.cn  
