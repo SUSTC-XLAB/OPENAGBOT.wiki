@@ -7,31 +7,70 @@
 ### 大创项目“温室自动化机器人”组 | TEAM “Automatic Robot in Greenhouse”
 ***
 
-项目名称："CHESNUT" 温室自动化助手机器人 | PROJECT NAME: "CHESNUT" Greenhouse Robot  
-项目单位：南方科技大学创新创业学院，温室自动化机器人大创项目组 | PROJEST TEAM: “Automatic Robot in Greenhouse” from SUSTech  
+项目名称："CHESNUT" 温室自动化助手机器人  
+PROJECT NAME: "CHESNUT" Greenhouse Robot  
+项目单位：南方科技大学创新创业学院，温室自动化机器人大创项目组  
+PROJEST TEAM: “Automatic Robot in Greenhouse” from SUSTech  
 地 址：广东省深圳市南山区学院大道1088号南方科技大学  
-电 话：18155702158  
+ADDRESS: South university of science and technology, no. 1088, college avenue,   
+Nanshan district, Shenzhen city, Guangdong province, China  
+电 话：(+86) 18155702158  
+CELL PHONE: (+86) 18155702158  
 电子邮件：11610232@mail.sustc.edu.cn  
+E-MAIL: 11610232@mail.sustc.edu.cn  
 联 系 人：刘嘉伟  
+CONTACT: Liu Jiawei
+
 </div>
 
 ***
 
-### 目 录：  
-#### 执行概要
-#### 第一部分 基本情况  
-#### 第二部分 人员构成  
-#### 第三部分 产品概述  
-#### 第四部分 研究与开发  
-#### 第五部分 行业及市场情况  
-#### 第六部分 营销策略  
-#### 第七部分 产品制造  
-#### 第八部分 项目实施进度  
-#### 引用  
+### 目 录 | Content：  
+#### 执行概要 | BRIEF INTRODUCTION  
+#### 第一部分 基本情况 | BASIC INFORMATION   
+#### 第二部分 人员构成 | PERSONNEL  
+#### 第三部分 产品概述 | PRODUCT INFORMATION  
+#### 第四部分 研究与开发 | DEVELOPMENT AND RESEARCH  
+#### 第八部分 项目实施进度 | CURRENT PROGRESS  
+#### 引用 | REFERENCE  
+
+***
+## UPDATE:
+***
+
+Teacher reply:  
+Case: glass greenhouse with solid (hard) road  
+Main function: crop-dusting  
+
+#### Analysis:  
+1. In which case (i.e. which crop/flower/vegetable) can crop-dusting be useful  
+2. How crop-dusting damage human body and how can we improve this  
+3. How can we save money for farmers (like, by using pesticide smartly)  
+
+#### Functions:  
+1. Green plants identifying (using FluorCam technology)  
+2. Plant disease identifying   
+
+#### MVP:  
+1. Able to move along trace  
+2. Able to identify the existing of plants  
+3. Able to dust  
 
 ***
 
-<h3 align="center">执行概要</h3>
+Development in the next steps focus on providing crop-dusting functionality  
+We will try to  
+1. define our aiming (i.e. why focusing on crop-dusting)
+2. analysis the current situation (mainly shortages) in crop-dusting industry  
+3. discuss how we provide these functions
+4. what are our advantages
+5. design MVP (start with structure designing)
+
+SEE YOU NEXT WEEK!
+***
+## Original page:
+***
+<h3 align="center">执行概要 | BRIEF INTRODUCTION</h3>
 
 1. 基本情况：CHESNUT温室自动化机器人项目（以下称“本项目”）于2018年4月立项，于2018年10月正式启动，依托南方科技大学创新创业学院优秀的教育，实践资源，致力于向传统农业转型的趋势中献出高校创新的一份力。目前本项目主要参与者为南方科技大学本科生三人，项目指导老师为南科大创新创业学院讲师。本项目依托国家级大学生创新创业训练项目经费支持，项目核心技术开发正在稳步实施中。
 2. 项目人员概况：本项目指导老师张冬，博士后，有丰富的创新创业项目实践与教学经验。本项目团队成员蒋莹（女）、梁振宇、刘嘉伟，为南方科技大学大三在读本科生，专业基础踏实，实践能力强。
