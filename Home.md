@@ -82,7 +82,7 @@ SEE YOU NEXT WEEK!
 
 ***
 
-<h3 align="center">第一部分 基本情况</  h3>
+<h3 align="center">第一部分 基本情况</h3>
 
 项目名称：CHESNUT温室自动化助手机  器人  
 项目单位：南方科技大学创新创业学院，温室自动化机器人大创项  目组  
